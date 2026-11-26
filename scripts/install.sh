@@ -15,7 +15,7 @@ BOLD='\033[1m'
 print_header() {
     echo ""
     echo -e "${CYAN}╔════════════════════════════════════════════════════════════════╗${RESET}"
-    echo -e "${CYAN}║${RESET}${WHITE}  ZYRO AI  ${DIM}•${RESET}${WHITE}  Installer  ${DIM}•${RESET}${WHITE}  v2.0.0                             ${CYAN}║${RESET}"
+    echo -e "${CYAN}║${RESET}${WHITE}  ZYRO AI  ${DIM}•${RESET}${WHITE}  Installer  ${DIM}•${RESET}${WHITE}  v2.1.0                             ${CYAN}║${RESET}"
     echo -e "${CYAN}╠════════════════════════════════════════════════════════════════╣${RESET}"
     echo -e "${CYAN}║${RESET}  ${DIM}© 2026 Arkeos, Philippines${RESET}                                    ${CYAN}║${RESET}"
     echo -e "${CYAN}╚════════════════════════════════════════════════════════════════╝${RESET}"
@@ -126,5 +126,5 @@ fi
 print_footer
 
 echo -e "${DIM}────────────────────────────────────────────────────────────────────${RESET}"
-echo -e "${DIM}  Zyro AI v2.0.0 • Models: Groq compound + Gemini 3 Flash Preview${RESET}"
+echo -e "${DIM}  Zyro AI v2.1.0 • Models: Groq compound + Gemini 3 Flash Preview${RESET}"
 echo -e "${DIM}────────────────────────────────────────────────────────────────────${RESET}"
