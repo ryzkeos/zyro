@@ -5,7 +5,7 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PROJECT_DIR="$(dirname "$SCRIPT_DIR")"
 
 echo "═══════════════════════════════════════════════════════════════"
-echo "  ZYRO AI — v2.0.0 — Deployer"
+echo "  ZYRO AI — v2.1.0 — Deployer"
 echo "  Mode: $MODE"
 echo "═══════════════════════════════════════════════════════════════"
 
